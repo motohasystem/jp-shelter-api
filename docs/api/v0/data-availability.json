@@ -1296,12 +1296,6 @@
         "emergency": false
       },
       {
-        "code": "203831",
-        "name": "長野県箕輪町",
-        "evacuation": true,
-        "emergency": false
-      },
-      {
         "code": "252042",
         "name": "滋賀県近江八幡市",
         "evacuation": true,
@@ -1369,8 +1363,8 @@
     "unavailable": 191,
     "bothMissing": 191,
     "evacuationMissing": 8,
-    "emergencyMissing": 27,
+    "emergencyMissing": 26,
     "evacuationTotal": 1718,
-    "emergencyTotal": 1699
+    "emergencyTotal": 1700
   }
 }
